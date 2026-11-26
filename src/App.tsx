@@ -4,11 +4,23 @@ import { PerfumeDetalhes } from "./pages/PerfumeDetalhes";
 
 function App() {
   return (
-    <div className="bg-gray-50 min-h-screen " >
+    // Container global: define o fundo cinza (bg-gray-200), altura mínima da tela (min-h-screen) 
+    // e garante que o layout ocupe a largura toda, evitando a "faixa preta" no topo
+    <div className="bg-gray-200 min-h-screen w-full flex flex-col" >
+      
+      {/* BrowserRouter: Habilita a navegação entre páginas sem recarregar o navegador */}
       <BrowserRouter>
+        
+        {/* Routes: Agrupa todas as rotas do sistema */}
         <Routes>
+          
+          {/* Rota raiz: quando a URL for "/", renderiza a página Home (vitrine) */}
           <Route path="/" element={<Home />} />
+          
+          {/* Rota dinâmica: o ":id" permite que a mesma página renderize perfumes diferentes.
+              Ex: "/perfume/1" ou "/perfume/5" */}
           <Route path="/perfume/:id" element={<PerfumeDetalhes />} />
+          
         </Routes>
       </BrowserRouter>
     </div>
