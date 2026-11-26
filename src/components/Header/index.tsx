@@ -30,24 +30,24 @@ export function Header({categoria, setCategoria, rolarParaVitrine}:HeaderType) {
       {/* Menu Horizontal - PC */}
       <div className="hidden md:flex gap-8" >
         <div className="flex gap-8 " >
-          {/* ACTIVE ADICIONADO AQUI NO BOTÃO DO PC */}
+          
           <button 
             onClick={() => { setCategoria('Todos'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Todos' ? 'bg-gray-900 text-white rounded-sm p-3 hover:text-white transition delay-50 duration-300 ease-in-out' : ''} text-gray-600 hover:text-black active:scale-95 transition cursor-pointer`}
+            className={`${categoria === 'Todos' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Todos
           </button>
 
           <button 
             onClick={() => { setCategoria('Masculino'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Masculino' ? 'bg-gray-900 text-white rounded-sm p-3 hover:text-white transition delay-50 duration-300 ease-in-out' : ''} text-gray-600 hover:text-black active:scale-95 transition cursor-pointer`}
+            className={`${categoria === 'Masculino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Masculino
           </button>
 
           <button 
             onClick={() => { setCategoria('Feminino'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Feminino' ? 'bg-gray-900 text-white rounded-sm p-3 hover:text-white transition delay-50 duration-300 ease-in-out' : ''} text-gray-600 hover:text-black active:scale-95 transition cursor-pointer`}
+            className={`${categoria === 'Feminino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Feminino
           </button>
@@ -57,10 +57,9 @@ export function Header({categoria, setCategoria, rolarParaVitrine}:HeaderType) {
       {/* Menu Mobile */}
       <div className="relative md:hidden" ref={menuRef}>
         
-        {/* ACTIVE ADICIONADO NO BOTÃO HAMBÚRGUER */}
         <button 
           onClick={(e) => { e.stopPropagation(); setMenuAberto(!menuAberto); }} 
-          className="px-2 py-2 shadow-md hover:bg-gray-100 active:bg-gray-200 active:scale-90 transition rounded-full"
+          className="px-2 py-2 shadow-md md:hover:bg-gray-100 active:bg-gray-200 active:scale-90 transition duration-100 touch-manipulation rounded-full"
         >
           {menuAberto ? <BiX /> : <BiMenu />}
         </button>
@@ -69,19 +68,19 @@ export function Header({categoria, setCategoria, rolarParaVitrine}:HeaderType) {
           <div className="absolute right-0 mt-2 z-10 bg-white rounded-lg shadow-lg w-48 p-2 flex flex-col" >
             <button 
               onClick={() => { setCategoria('Todos'); setMenuAberto(false); rolarParaVitrine() }} 
-              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 hover:bg-gray-800 hover:text-white transition delay-50 duration-300 ease-in-out"
+              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 md:hover:bg-gray-800 md:hover:text-white transition duration-100 touch-manipulation"
             >
               Todos
             </button>
             <button 
               onClick={() => { setCategoria('Masculino'); setMenuAberto(false); rolarParaVitrine() }} 
-              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 hover:bg-gray-800 hover:text-white transition delay-50 duration-300 ease-in-out"
+              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 md:hover:bg-gray-800 md:hover:text-white transition duration-100 touch-manipulation"
             >
               Masculino
             </button>
             <button 
               onClick={() => { setCategoria('Feminino'); setMenuAberto(false); rolarParaVitrine() }} 
-              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 hover:bg-gray-800 hover:text-white transition delay-50 duration-300 ease-in-out"
+              className="active:bg-gray-200 active:scale-95 w-full text-left px-10 py-2 md:hover:bg-gray-800 md:hover:text-white transition duration-100 touch-manipulation"
             >
               Feminino
             </button>
