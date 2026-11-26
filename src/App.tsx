@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Home } from "./pages/Home";
 import { PerfumeDetalhes } from "./pages/PerfumeDetalhes";
+import { ScrollToTop } from "./helpers/ScrollToTop";
 
 function App() {
   return (
@@ -10,7 +11,7 @@ function App() {
       
       {/* BrowserRouter: Habilita a navegação entre páginas sem recarregar o navegador */}
       <BrowserRouter>
-        
+        <ScrollToTop />
         {/* Routes: Agrupa todas as rotas do sistema */}
         <Routes>
           
