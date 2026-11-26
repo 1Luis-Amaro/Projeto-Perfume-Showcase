@@ -38,12 +38,24 @@ export function PerfumeDetalhes() {
         </h2>
 
         {/* Link para o WhatsApp (abre em nova aba com a mensagem pré-preenchida) */}
-        <a target="_blank" rel="noopener noreferrer" href={`https://wa.me/5519992686115?text=${encodeURIComponent("Olá, tenho interesse no perfume " + perfumeEncontrado.nome)}`} className="bg-green-500 text-white  rounded-lg hover:bg-green-600 transition py-3 px-6 mt-6 text-center flex justify-center gap-2 items-center w-full text-lg ">
+        {/* CLASSES ACTIVE ADICIONADAS AQUI NO BOTÃO INTEIRO */}
+        <a 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          href={`https://wa.me/5519992686115?text=${encodeURIComponent("Olá, tenho interesse no perfume " + perfumeEncontrado.nome)}`} 
+          className="bg-green-500 text-white rounded-lg hover:bg-green-600 active:bg-green-700 active:scale-95 transition py-3 px-6 mt-6 text-center flex justify-center gap-2 items-center w-full text-lg"
+        >
           Comprar no Whatsapp  <BiLogoWhatsapp className="w-5 h-5"/>
         </a>
         
         {/* Botão para voltar à página inicial */}
-        <Link to="/" className="flex items-center justify-center w-full mt-3 py-3 border border-gray-300 rounded-lg text-gray-600 hover:bg-rose-500  hover:text-white transition duration-300 ease-in-out text-sm font-medium">Voltar</Link>
+        {/* CLASSES ACTIVE ADICIONADAS AQUI NO BOTÃO VOLTAR */}
+        <Link 
+          to="/" 
+          className="flex items-center justify-center w-full mt-3 py-3 border border-gray-300 rounded-lg text-gray-600 hover:bg-rose-500 hover:text-white active:bg-rose-600 active:scale-95 transition duration-300 ease-in-out text-sm font-medium"
+        >
+          Voltar
+        </Link>
       </div>
     </div>
   );

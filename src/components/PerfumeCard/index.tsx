@@ -12,7 +12,7 @@ export function PerfumeCard({ perfume }: PerfumeCardType) {
     <Link to={`/perfume/${perfume.id}`} key={perfume.id}>
       <div
         // Cartão com alinhamento à esquerda, efeito de zoom suave e sombra ao passar o mouse
-        className="text-left rounded-lg p-4 flex flex-col items-center hover:scale-105 transition hover:shadow-md"
+        className="text-left rounded-lg p-4 flex flex-col items-center hover:scale-105 transition hover:shadow-md active:scale-95 active:bg-gray-100 active:duration-100"
       >
         {/* Imagem do perfume com tamanho fixo e proporção mantida */}
         <img src={perfume.imagem} className="w-32 h-32 object-contain mb-4" />
