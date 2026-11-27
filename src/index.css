@@ -1,20 +1,17 @@
-@import "tailwindcss"; 
+@import "tailwindcss";
 
-@theme{
+@theme {
     --font-serif: "Playfair Display", serif;
-
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  width: 100vw;
-  height: 100vh
-}
-html, body {
-  max-width: 100%;
-  overflow-x: hidden;
+  width: 100%;
+  min-height: 100vh; /* A mágica está aqui: min-height em vez de height */
 }

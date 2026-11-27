@@ -7,7 +7,7 @@ function App() {
   return (
     // Container global: define o fundo cinza (bg-gray-200), altura mínima da tela (min-h-screen) 
     // e garante que o layout ocupe a largura toda, evitando a "faixa preta" no topo
-    <div className="bg-gray-200 min-h-screen w-full flex flex-col" >
+<div className="bg-gray-200 min-h-screen w-full flex flex-col">
       
       {/* BrowserRouter: Habilita a navegação entre páginas sem recarregar o navegador */}
       <BrowserRouter>
