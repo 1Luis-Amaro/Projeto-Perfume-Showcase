@@ -33,21 +33,21 @@ export function Header({categoria, setCategoria, rolarParaVitrine}:HeaderType) {
           
           <button 
             onClick={() => { setCategoria('Todos'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Todos' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
+            className={`${categoria === 'Todos' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Todos
           </button>
 
           <button 
             onClick={() => { setCategoria('Masculino'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Masculino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
+            className={`${categoria === 'Masculino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Masculino
           </button>
 
           <button 
             onClick={() => { setCategoria('Feminino'); setMenuAberto(false); rolarParaVitrine() }} 
-            className={`${categoria === 'Feminino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 md:hover:text-black active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
+            className={`${categoria === 'Feminino' ? 'bg-gray-900 text-white rounded-sm p-3' : ''} text-gray-600 active:scale-95 active:bg-gray-200 transition duration-100 touch-manipulation cursor-pointer`}
           >
             Feminino
           </button>
