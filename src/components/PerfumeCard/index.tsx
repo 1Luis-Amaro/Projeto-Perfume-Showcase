@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
-import type { Perfume } from "../../types";
+import type { Perfume } from "../../types/Perfume";
+import { formatarMoeda } from "../../helpers/FormatarMoeda";
 
 // Define o molde das props: o componente espera receber um objeto do tipo Perfume
 type PerfumeCardType = {
@@ -30,10 +31,7 @@ export function PerfumeCard({ perfume }: PerfumeCardType) {
           </p>
           {/* Preço formatado automaticamente para o padrão de moeda brasileiro (R$) */}
           <p className="text-lg font-bold text-black mt-2 w-full">
-            {perfume.preco.toLocaleString("pt-BR", {
-              style: "currency",
-              currency: "BRL",
-            })}
+            {formatarMoeda(perfume.preco)}
           </p>
         </div>
       </div>

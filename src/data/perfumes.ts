@@ -11,7 +11,7 @@ import perfume10 from '../assets/perfume10.jpg'
 import perfume11 from '../assets/perfume11.jpg'
 import perfume12 from '../assets/perfume12.jpg'
 
-import type { Perfume } from '../types'
+import type { Perfume } from '../types/Perfume'
 
 
 export const perfumes: Perfume[] = [

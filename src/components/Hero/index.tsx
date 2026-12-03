@@ -30,7 +30,7 @@ export function Hero({ setCategoria, rolarParaVitrine }: Herotype) {
             setCategoria("Todos");
             rolarParaVitrine();
           }}
-          className="bg-black text-white px-8 rounded hover:bg-gray-800 transition duration-300 inline-block mt-8 no-underline py-3 cursor-pointer"
+          className="bg-black text-white px-8 rounded hover:bg-gray-800 duration-300 inline-block mt-8 no-underline py-3 cursor-pointer hover:scale-105 transition hover:shadow-md active:scale-95"
         >
           Ver Coleção
         </button>
